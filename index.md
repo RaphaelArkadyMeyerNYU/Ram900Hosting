@@ -17,7 +17,7 @@ I am a Postdoc at UC Berkeley, hosted by [Michael Mahoney](https://www.stat.berk
 
 <!-- I research the interplay of theoretical statistics and computation, largely through the lens of linear algebra. -->
 
-I research problems in numerical computing from the perspective of theoretical computer science, often with applications to machine learning of quantum information science.
+I research problems in numerical computing from the perspective of theoretical computer science, often with applications to machine learning of quantum many-body physics.
 
 In the summer of 2022, I visited [Michael Kapralov's](https://theory.epfl.ch/kapralov/) group at EPFL and [Haim Avron's](http://www.math.tau.ac.il/~haimav/) group at TAU.
 
