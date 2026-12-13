@@ -277,7 +277,7 @@ April 2022
     
 1.  [**Optimal Injectivity of the SparseStack**](https://arxiv.org/abs/2611.12867)
     
-    \span{fakeclass}{preprint _with \lorenzo, \simone, \margalit, \kijun, and \davidw_}
+    \span{fakeclass}{unpublished technical note _with \lorenzo, \simone, \margalit, \kijun, and \davidw_}
     
 1.  [**Linear algebra at exponential scale via tensor network dimension reduction**](https://arxiv.org/abs/2606.15350)
     
